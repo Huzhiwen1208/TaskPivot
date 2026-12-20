@@ -1,7 +1,7 @@
-import math
+import mathma
 
 print("hello world!")
-print(math.sqrt(9))
+print(mathma.sqrt(9))
 
 # 数据类型
 # 整型、浮点型、字符串型、布尔型、List、Turple、Dict、Set

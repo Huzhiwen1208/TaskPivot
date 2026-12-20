@@ -1,0 +1,54 @@
+{
+  "train": {
+    "LOGIN": [
+      "I forgot my password.",
+      "My sign-in code has expired.",
+      "I am locked out of my account.",
+      "The password reset link does not work.",
+      "I cannot log in with my email.",
+      "Two-factor authentication keeps failing.",
+      "My username is not recognized.",
+      "The login page rejects my password."
+    ],
+    "BILL": [
+      "My credit card was charged twice.",
+      "Please refund the extra charge.",
+      "I need a copy of my invoice.",
+      "The amount on my receipt is wrong.",
+      "I see an unknown payment.",
+      "The discount is missing from my bill.",
+      "When will my refund arrive?",
+      "I was billed after cancellation."
+    ],
+    "SHIP": [
+      "Where is my parcel?",
+      "The courier missed my address.",
+      "The tracking link is broken.",
+      "Can I change the delivery address?",
+      "My package is late.",
+      "The shipment has not moved in days.",
+      "My order was delivered to the wrong door.",
+      "Please give me the tracking number."
+    ]
+  },
+  "holdout": {
+    "LOGIN": [
+      "After the reset I still cannot get into my account.",
+      "The access code never reaches my phone.",
+      "My sign-in attempt says incorrect credentials.",
+      "How do I unlock my profile?"
+    ],
+    "BILL": [
+      "My card statement shows an extra fee.",
+      "Could you send a VAT invoice?",
+      "I paid for one item but was charged for two.",
+      "The refund is missing from my balance."
+    ],
+    "SHIP": [
+      "My box went to my old apartment.",
+      "The driver never brought my order.",
+      "Tracking still says the item is in transit.",
+      "When should my package reach me?"
+    ]
+  }
+}
