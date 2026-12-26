@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: 0BSD. Web code only. Media credit below. -->
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>月球放映室</title><style>
+* {box-sizing:border-box}
+body {margin:0; color:#f3f7fc; background:#0a1222;
+      font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main {max-width:1200px;margin:auto;padding:clamp(22px,5vw,70px) 4vw 36px}
+header {padding-bottom:28px;border-bottom:1px solid #34415a;margin-bottom:30px}
+small {color:#88e5ce;font-weight:600;letter-spacing:0.06em}
+h1 {font-size:clamp(32px,5vw,56px);line-height:1.15;margin:14px 0;letter-spacing:0.01em}
+p {margin:8px 0;color:#bfcde1}
+section {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:20px}
+article {min-width:0;background:#141f34;border:1px solid #34415a;border-radius:15px;overflow:hidden;display:flex;flex-direction:column}
+video {max-width:100%;width:100%;aspect-ratio:16/9;background:#000;display:block}
+.info {padding:20px;display:flex;flex-direction:column;flex:1}
+h2 {font-size:21px;line-height:1.35;margin:9px 0 0}
+.info p {font-size:15px;margin-bottom:20px}
+.info a {margin-top:auto}
+a {color:#96dfed;text-underline-offset:4px}
+a:hover {color:white}
+footer {font-size:14px;margin-top:30px;border-top:1px solid #34415a;padding-top:16px;color:#bfcde1}
+</style></head>
+<body><main>
+<header><small>天文观察　/　2026 年月相专题</small>
+<h1>月球放映室</h1>
+<p>三段本地影片，从月面明暗看到地月距离。画面朝向为南方在上，影片均无配乐。</p></header>
+<section>
+    <article>
+      <video controls playsinline preload="metadata" poster="posters/01.jpg" aria-label="月相观测图">
+        <source src="videos/01.mp4" type="video/mp4">
+      </video>
+      <div class="info">
+        <small>第 01 部　·　360p　·　25.30 MB</small>
+        <h2>月相观测图</h2>
+        <p>对照月面标注和旁边的轨道图，找出满月出现的位置。</p>
+        <a href="videos/01.mp4">单独打开本地视频 ↗</a>
+      </div>
+    </article>
+    <article>
+      <video controls playsinline preload="metadata" poster="posters/02.jpg" aria-label="月面的明暗">
+        <source src="videos/02.mp4" type="video/mp4">
+      </video>
+      <div class="info">
+        <small>第 02 部　·　360p　·　11.85 MB</small>
+        <h2>月面的明暗</h2>
+        <p>去掉标注，观察月球亮面怎样由窄变宽，再慢慢变窄。</p>
+        <a href="videos/02.mp4">单独打开本地视频 ↗</a>
+      </div>
+    </article>
+    <article>
+      <video controls playsinline preload="metadata" poster="posters/03.jpg" aria-label="地球和月球有多远">
+        <source src="videos/03.mp4" type="video/mp4">
+      </video>
+      <div class="info">
+        <small>第 03 部　·　360p　·　0.65 MB</small>
+        <h2>地球和月球有多远</h2>
+        <p>观察月球与地球的距离怎样变化，注意两者的大小比例。</p>
+        <a href="videos/03.mp4">单独打开本地视频 ↗</a>
+      </div>
+    </article></section>
+<footer>影像与封面来自 NASA Scientific Visualization Studio · Ernie Wright (USRA)
+<p>Moon Phase and Libration, 2026 South Up · SVS 5588</p>
+<p>视频和封面均保存在本机。移动网站时，请保留 videos 与 posters 两个文件夹。</p>
+</footer></main></body></html>
